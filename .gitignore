@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# 本地运行数据与生成物
+app/cache/
+app/*状态.json
+app/*.jsonl
+*.zip
+发布包/
+发布包-*/
+.build*/
+检查报告.json
+检查预览.png
+
+# 第三方二进制不随仓库提交（见 tools/README.md）
+tools/ffmpeg.exe
+tools/ffmpeg

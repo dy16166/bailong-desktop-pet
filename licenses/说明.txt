@@ -1,0 +1,6 @@
+运行库及许可
+
+Qt / PySide6 以动态链接方式提供，组件与可执行文件分开存放于 _internal 目录。此目录中保留了上游随包许可文件，另附 GNU LGPL v3、GPL v3 文本。Qt 上游保留的商业许可说明不表示用户购买了商业许可。
+
+FFmpeg 是独立调用的程序，随交接包提供。其版本、编译选项和许可信息见 FFmpeg.txt。运行库的版本与源代码入口见 components.json。
+Python、Pillow、psutil 和 PyInstaller 的许可文件单独保留。点击声来源说明见 app\sounds。角色美术和动画的使用范围见 ASSETS.md。
